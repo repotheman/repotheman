@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="./banner.svg" alt="Ripudaman Singh Rathore — full-stack · web · mobile · video" width="100%"/>
+</p>
+
 # Hi there 👋, I'm Ripudaman Singh
 
 <div align="center">
 
-# Full-Stack Developer • AI Enthusiast • BCA Student
+# Full-Stack Developer • Video Editor • Creative Technologist
 
-Building software that solves real-world problems through clean code, thoughtful design, and intelligent automation.
+Building software that solves real-world problems through clean code, thoughtful design, and intelligent automation — and shipping the launch film too.
 
 </div>
 
@@ -12,9 +16,9 @@ Building software that solves real-world problems through clean code, thoughtful
 
 ## 🚀 About Me
 
-- 🎓 Bachelor of Computer Applications (BCA)
-- 💻 Full-Stack Developer
-- 🤖 Passionate about Artificial Intelligence & Machine Learning
+- 🎓 Bachelor of Computer Applications (BCA) graduate
+- 💻 Full-Stack Developer — Java full-stack internship, 2026
+- ✳ Founder of [Somehow](https://www.linkedin.com/company/its-somehow/), a creative tech agency (websites + video)
 - 📱 Building Web & Mobile Applications
 - 🎬 4+ years of Video Editing & Motion Graphics
 - 🌱 Currently learning Go, System Design, and Cloud Technologies
@@ -74,15 +78,39 @@ Building software that solves real-world problems through clean code, thoughtful
 
 ## 🚀 Featured Projects
 
-### 🧠 AlgoMentor
+### 🧪 [LabBuddy](https://github.com/repotheman/project-lab)
 
-An AI-powered coding interview preparation platform that helps developers practice DSA, receive intelligent feedback, and improve problem-solving skills.
+A modern, multi-tenant Laboratory Information Management System (LIMS) for diagnostic centres — patient registration, configurable test masters, billing, specimen tracking, and clinical reporting across branches.
 
-**Tech:** Next.js • TypeScript • AI • PostgreSQL • Tailwind CSS
+**Tech:** Next.js • Spring Boot • PostgreSQL • Docker
 
 ---
 
-### 🔊 AudioCensorPro
+### 📹 [Relay](https://github.com/repotheman/relay)
+
+A real-time, peer-to-peer video meeting platform with encrypted chat — direct WebRTC media between participants, minimal server in the middle.
+
+**Tech:** TypeScript • Next.js • WebRTC • Socket.IO
+
+---
+
+### 📝 [Quizzy](https://github.com/repotheman/quizzy)
+
+A full-stack proctored assessment platform — timed quizzes, role-based access, server-anchored timers, violation tracking, and auto-termination.
+
+**Tech:** Next.js • TypeScript • PostgreSQL • Prisma • NextAuth
+
+---
+
+### 🌙 [Nightstand Clock](https://github.com/repotheman/nighstand-clock)
+
+An OLED-optimised bedside clock for iOS — burn-in protection, auto-dimming, keep-awake, and customisable themes.
+
+**Tech:** React Native • Expo • TypeScript
+
+---
+
+### 🔊 [AudioCensorPro](https://github.com/repotheman/Audio-Censor-Pro)
 
 An AI-powered audio processing application that automatically detects and censors profanity while preserving natural speech quality.
 
@@ -90,19 +118,11 @@ An AI-powered audio processing application that automatically detects and censor
 
 ---
 
-### 📊 MyPM
+### 🧠 AlgoMentor
 
-A modern project management platform for planning, tracking, and collaborating on projects with real-time updates and intuitive dashboards.
+An AI-powered coding interview preparation platform that helps developers practice DSA, receive intelligent feedback, and improve problem-solving skills.
 
-**Tech:** React • Node.js • PostgreSQL • Socket.IO
-
----
-
-### 🎮 Who's the Spy
-
-A real-time multiplayer social deduction party game where players bluff, investigate, and uncover the hidden spy.
-
-**Tech:** React Native • Expo • Node.js • WebSockets
+**Tech:** Next.js • TypeScript • AI • PostgreSQL • Tailwind CSS
 
 ---
 
@@ -146,16 +166,16 @@ A real-time multiplayer social deduction party game where players bluff, investi
 
 <p align="left">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<a href="https://ripudaman.tech">
+<img src="https://img.shields.io/badge/ripudaman.tech-141210?style=for-the-badge&logo=googlechrome&logoColor=F7F0E2"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+<a href="https://www.linkedin.com/in/ripudaman-singh-rathore">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+<a href="https://www.linkedin.com/company/its-somehow/">
+<img src="https://img.shields.io/badge/Somehow_✳-E85D26?style=for-the-badge&logoColor=white"/>
 </a>
 
 </p>
@@ -167,5 +187,7 @@ A real-time multiplayer social deduction party game where players bluff, investi
 ### 💻 "Code. Learn. Build. Repeat."
 
 ⭐ Thanks for stopping by! Feel free to explore my repositories and connect with me.
+
+<sub>somehow, it ships. ✳</sub>
 
 </div>
