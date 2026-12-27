@@ -1,171 +1,59 @@
-# Hi there 👋, I'm Ripudaman Singh
-
-<div align="center">
-
-# Full-Stack Developer • AI Enthusiast • BCA Student
-
-Building software that solves real-world problems through clean code, thoughtful design, and intelligent automation.
-
-</div>
-
----
-
-## 🚀 About Me
-
-- 🎓 Bachelor of Computer Applications (BCA)
-- 💻 Full-Stack Developer
-- 🤖 Passionate about Artificial Intelligence & Machine Learning
-- 📱 Building Web & Mobile Applications
-- 🎬 4+ years of Video Editing & Motion Graphics
-- 🌱 Currently learning Go, System Design, and Cloud Technologies
-- 🚀 Always building something new
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### AI & Data Science
-
-- Pandas
-- NumPy
-- Scikit-Learn
-- TensorFlow
-- LangChain
-- Google Gemini API
-
-### Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🧠 AlgoMentor
-
-An AI-powered coding interview preparation platform that helps developers practice DSA, receive intelligent feedback, and improve problem-solving skills.
-
-**Tech:** Next.js • TypeScript • AI • PostgreSQL • Tailwind CSS
-
----
-
-### 🔊 AudioCensorPro
-
-An AI-powered audio processing application that automatically detects and censors profanity while preserving natural speech quality.
-
-**Tech:** Python • Machine Learning • Audio Processing • AI
-
----
-
-### 📊 MyPM
-
-A modern project management platform for planning, tracking, and collaborating on projects with real-time updates and intuitive dashboards.
-
-**Tech:** React • Node.js • PostgreSQL • Socket.IO
-
----
-
-### 🎮 Who's the Spy
-
-A real-time multiplayer social deduction party game where players bluff, investigate, and uncover the hidden spy.
-
-**Tech:** React Native • Expo • Node.js • WebSockets
-
----
-
-## 📈 GitHub Stats
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=repotheman&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=repotheman&theme=tokyonight&hide_border=true"/>
+  <img src="./banner.svg" alt="Ripudaman Singh Rathore — full-stack developer × video editor" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=repotheman&layout=compact&theme=tokyonight&hide_border=true"/>
+  <a href="https://ripudaman.tech"><img src="https://img.shields.io/badge/▶_ripudaman.tech-141210?style=for-the-badge&logoColor=F7F0E2" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/ripudaman-singh-rathore"><img src="https://img.shields.io/badge/LinkedIn-E85D26?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/company/its-somehow/"><img src="https://img.shields.io/badge/Somehow_✳_agency-141210?style=for-the-badge&logoColor=F7F0E2" alt="Somehow agency"/></a>
 </p>
 
----
-
-## 🌱 Currently Learning
-
-- Go Programming
-- System Design
-- Kubernetes
-- DevOps
-- AI Agents
-- Distributed Systems
+<p align="center"><sub>Jaipur, India · BCA graduate · Java full-stack internship, 2026 · founder of Somehow, a creative tech agency</sub></p>
 
 ---
 
-## 💡 What I'm Interested In
+### `00:00` — the idea
 
-- 🤖 Artificial Intelligence
-- 🌐 Full-Stack Development
-- 📱 Mobile App Development
-- ☁️ Cloud Computing
-- ⚡ Backend Engineering
-- 🎨 UI/UX Design
-- 🎬 Creative Media & Motion Graphics
+Most developers ship code. Most editors ship films. I do both, in one timeline — so the product and the story that sells it are built by the same hands, with the same taste.
 
----
+### `00:12` — selected scenes
 
-## 📫 Connect With Me
+| ▶ | Project | The cut |
+|---|---|---|
+| **01** | **[LabBuddy](https://github.com/repotheman/project-lab)** | Multi-tenant lab management system for diagnostic centres — patients, billing, specimen tracking, clinical reporting across branches. `Next.js · Spring Boot · PostgreSQL · Docker` |
+| **02** | **[Relay](https://github.com/repotheman/relay)** | Peer-to-peer video meetings with encrypted chat — direct WebRTC media, minimal server in the middle. `TypeScript · Next.js · WebRTC · Socket.IO` |
+| **03** | **[Quizzy](https://github.com/repotheman/quizzy)** | Proctored assessment platform — timed quizzes, role-based access, violation tracking, auto-termination. `Next.js · TypeScript · Prisma · PostgreSQL` |
+| **04** | **[Nightstand Clock](https://github.com/repotheman/nighstand-clock)** | OLED-optimised bedside clock for iOS — burn-in protection, auto-dimming, keep-awake. `React Native · Expo` |
+| **05** | **[Audio-Censor-Pro](https://github.com/repotheman/Audio-Censor-Pro)** | AI that detects and censors profanity in audio while preserving natural speech. `Python · Machine Learning` |
 
-<p align="left">
+### `01:04` — the tracks
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
+```text
+V2  creative    video editing · motion graphics · 4+ years
+V1  frontend    React · Next.js · React Native · Expo · Tailwind
+A1  backend     Spring Boot · Node.js · Express · FastAPI
+A2  data        PostgreSQL · MongoDB · MySQL · Prisma
+FX  devops      Docker · Linux · AWS · Git
+    languages   Java · TypeScript · JavaScript · Python · Go · C++
+```
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
+### `01:30` — now playing
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
+- 🎬 Building **LabBuddy** and **Relay** in public
+- 📱 Recording **React Native tutorials** on YouTube
+- ✳ Running **Somehow** — websites + video for brands in Europe, the West and Southeast Asia
+- 🤝 Open to **freelance projects** and **full-stack / React Native roles** — [say hello](https://www.linkedin.com/in/ripudaman-singh-rathore)
 
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=repotheman&show_icons=true&theme=transparent&hide_border=true&title_color=E85D26&icon_color=E85D26&text_color=888888" alt="GitHub stats"/>
 </p>
 
+<p align="center"><sub>⏵ somehow, it ships. ✳</sub></p>
+
 ---
 
-<div align="center">
-
-### 💻 "Code. Learn. Build. Repeat."
-
-⭐ Thanks for stopping by! Feel free to explore my repositories and connect with me.
-
-</div>
+<p align="center"><sub>
+DIRECTED BY&nbsp; <b>Ripudaman Singh Rathore</b> &nbsp;·&nbsp; PRODUCED IN&nbsp; <b>Jaipur</b> &nbsp;·&nbsp; STUDIO&nbsp; <b>Somehow ✳</b><br/>
+CAST&nbsp; Java · TypeScript · React Native · Spring Boot · PostgreSQL · Docker · Premiere-grade taste<br/>
+NO TEMPLATES WERE HARMED IN THE MAKING OF THIS PROFILE
+</sub></p>
