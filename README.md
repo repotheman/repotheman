@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Ripudaman Singh Rathore — full-stack · web · mobile · video" width="100%"/>
+  <img src="./transit-map.svg" alt="Ripudaman Singh Rathore — full-stack · web · mobile · video" width="100%"/>
 </p>
 
 # Hi there 👋, I'm Ripudaman Singh
